@@ -1,4 +1,4 @@
-# Music Player v1.0.970 / 22nov2026 / MIT License
+# Music Player v1.0.972 / 05dec2026 / MIT License
 Play offline music files from a folder or playlist.  A large playback progress bar enables jumping forward and backward with just a single click or tap.
 
 <img src="images/musicplayer-screenshot.jpg">
