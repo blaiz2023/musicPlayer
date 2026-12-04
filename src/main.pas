@@ -30,9 +30,9 @@ uses gossroot, {$ifdef gui}gossgui, gosstext,{$endif} {$ifdef snd}gosssnd,{$endi
 //##
 //## ==========================================================================================================================================================================================================================
 //## Library.................. app code (main.pas)
-//## Version.................. 1.00.970 (+30)
+//## Version.................. 1.00.972 (+32)
 //## Items.................... 1
-//## Last Updated ............ 22nov2026, 21nov2026, 22sep2022
+//## Last Updated ............ 05dec2026, 22nov2026, 21nov2026, 22sep2022
 //## Lines of Code............ 2,100+
 //##
 //## main.pas ................ App specific code
@@ -274,8 +274,8 @@ else if (xname='msix.tags')           then result:='-'//for Clyde - 31jan2026
 else if (xname='msstore.name')        then result:='BlaizMusicPlayer'//optional - overrides default name for Clyde - 15apr2026
 
 
-else if (xname='ver')                 then result:='1.00.970'
-else if (xname='date')                then result:='22nov2026'
+else if (xname='ver')                 then result:='1.00.972'
+else if (xname='date')                then result:='05dec2026'
 else if (xname='name')                then result:='Music Player'
 else if (xname='web.name')            then result:='musicplayer'//used for website name
 else if (xname='des')                 then result:='Play offline music files from a folder or playlist'
