@@ -33,7 +33,7 @@ Play offline music files from a folder or playlist.  A large playback progress b
 * 64-bit compilation in Lazarus 4.6 (stable)
 
 # Download
-Download <a href="releases">Music Player</a> for Microsoft Windows, and Linux/MacOS via Wine.
+Download <a href="https://github.com/blaiz2023/musicPlayer/releases">Music Player</a> for Microsoft Windows, and Linux/MacOS via Wine.
 
 # Images
 <img src="images/musicplayer-screenshot2.jpg">
